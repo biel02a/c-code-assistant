@@ -1,30 +1,23 @@
 # Assistente de Código C
 
-Conceito de assistente para geração e explicação de código em C.
+Reconstrução de portfólio com assistência de IA. O conceito anterior de assistente foi implementado como uma ferramenta didática offline em Python, baseada em exemplos revisáveis de C. Não é um modelo generativo e não usa API, tokens ou execução automática de código.
 
-> **Status:** Documentação inicial; implementação não recuperada.
+## Funcionalidades
 
-## Objetivo
+- Consulta a seis tópicos: vetores, funções, ponteiros, memória dinâmica, estruturas e recursão.
+- Explicação e exemplo de código para cada tema.
+- Validação de consultas desconhecidas.
 
-Conceito de assistente para geração e explicação de código em C.
+## Execução
 
-## Tecnologias / conceitos
+Requer Python 3.8 ou superior, sem dependências externas.
 
-IA, C.
+```bash
+python -m src.assistente --listar
+python -m src.assistente ponteiros
+python -m unittest discover -s tests -v
+```
 
-## Escopo registrado
+## Limitações e validação
 
-- Interface e fluxo de perguntas previstos.
-- geração e explicação de exemplos.
-
-## Estado da implementação
-
-Esta documentação registra o escopo conhecido do projeto. O código original não está incluído; os recursos descritos não foram verificados nesta preparação. Não há comandos de instalação ou execução confirmados.
-
-## Próximos passos
-
-Código ou protótipo e documentação de integração sem tokens.
-
-## Créditos e publicação
-
-Projeto de estudo ou portfólio. Confirmar autoria, contribuições de colegas, permissões de dados e licença antes de publicação pública.
+A consulta é por tópico exato; não interpreta linguagem natural. A integração com IA generativa não foi reconstruída. Os testes foram preparados, mas ainda não executados nesta sessão. Os exemplos são educacionais.
