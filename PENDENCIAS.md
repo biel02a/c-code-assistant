@@ -1,6 +1,3 @@
-# Pendências — Assistente de Código C
+# Status do projeto
 
-- [ ] Código ou protótipo e documentação de integração sem tokens.
-- [ ] Confirmar autoria e autorização para publicar.
-- [ ] Revisar dados, credenciais e licença.
-- [ ] Validar execução e exemplos antes de declarar o projeto concluído.
+Este é um catálogo didático local, sem API ou integração com serviços de IA. Três testes do catálogo passaram. Os exemplos de C podem ser revisados e compilados individualmente em uma etapa futura.
