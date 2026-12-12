@@ -18,6 +18,10 @@ python -m src.assistente ponteiros
 python -m unittest discover -s tests -v
 ```
 
-## Limitações e validação
+## Limitações
 
-A consulta é por tópico exato; não interpreta linguagem natural. A integração com IA generativa não foi reconstruída. Os testes foram preparados, mas ainda não executados nesta sessão. Os exemplos são educacionais.
+A consulta é por tópico exato; não interpreta linguagem natural. A integração com IA generativa não foi reconstruída. Os exemplos são educacionais.
+
+## Validação
+
+Três testes passaram em Linux: tópicos cadastrados, normalização da consulta e rejeição de tópico desconhecido.
