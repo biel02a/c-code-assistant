@@ -4,7 +4,7 @@ Reconstrução de portfólio com assistência de IA. O conceito anterior de assi
 
 ## Funcionalidades
 
-- Consulta a seis tópicos: vetores, funções, ponteiros, memória dinâmica, estruturas e recursão.
+- Consulta a seis temas de C pelo terminal.
 - Explicação e exemplo de código para cada tema.
 - Validação de consultas desconhecidas.
 
@@ -18,10 +18,28 @@ python -m src.assistente ponteiros
 python -m unittest discover -s tests -v
 ```
 
+## Temas
+
+| Digite | O exemplo mostra |
+| --- | --- |
+| `vetores` | Um vetor de inteiros percorrido com `for` |
+| `funcoes` | Uma soma separada em função |
+| `ponteiros` | Uma variável alterada pelo endereço |
+| `memoria` | `malloc`, verificação do retorno e `free` |
+| `estruturas` | Uma `struct` com dois campos |
+| `recursao` | O fatorial e seu caso base |
+
+Digite o tema sem acento, como na tabela. Maiúsculas e minúsculas não fazem diferença.
+
+## Estrutura
+
+- `src/assistente.py`: catálogo de temas e interface de terminal.
+- `tests/test_assistente.py`: testes automatizados.
+
 ## Limitações
 
 A consulta é por tópico exato; não interpreta linguagem natural. A integração com IA generativa não foi reconstruída. Os exemplos são educacionais.
 
 ## Validação
 
-Três testes passaram em Linux: tópicos cadastrados, normalização da consulta e rejeição de tópico desconhecido.
+Três testes passaram em Linux: tópicos cadastrados, normalização da consulta e rejeição de tópico desconhecido. Os seis exemplos de C também compilaram com GCC (`-std=c11 -Wall -Wextra -Werror`) e rodaram sem erros.
